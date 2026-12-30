@@ -10,6 +10,17 @@ Trained on advanced stats (VORP, BPM, WS, PER, usage) and team strength from Bas
 - **Evaluation:** leave-one-season-out. The model trains on every season except one, then predicts the held-out season.
 - **Viewer:** a Tkinter window with one tab per season, showing predicted vs. actual vote shares as bar charts. It also includes a forecast for the current season.
 
+## Demo
+
+Each bar on the top graph represents the predicted MVP vote share, whereas the bottom graph represents the actual MVP vote share
+
+**2024:** 
+
+<img width="987" height="727" alt="image" src="https://github.com/user-attachments/assets/5a715bc1-bb46-4fae-b761-af991d04a957" />
+
+
+
+
 ## Run it
 pip install kagglehub pandas torch matplotlib seaborn
 python nba_mvp_predict.py
